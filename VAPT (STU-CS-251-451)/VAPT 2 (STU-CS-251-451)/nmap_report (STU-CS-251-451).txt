@@ -1,0 +1,4 @@
+# Nmap 7.95 scan initiated Wed Aug  6 09:48:43 2025 as: /usr/lib/nmap/nmap -sS -sV -Pn -T4 -oN nmap_report.txt zero.webappsecurity.com
+Failed to resolve "zero.webappsecurity.com".
+WARNING: No targets were specified, so 0 hosts scanned.
+# Nmap done at Wed Aug  6 09:48:53 2025 -- 0 IP addresses (0 hosts up) scanned in 10.07 seconds
